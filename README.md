@@ -7,6 +7,4 @@ so for analysis we utilised tableau .
 <img width="1366" height="768" alt="Screenshot 2026-12-02 013550" src="https://github.com/user-attachments/assets/431ea405-dc35-4f86-8fd3-8d8b99666783" />
 <img width="1366" height="768" alt="Screenshot 2026-12-02 013604" src="https://github.com/user-attachments/assets/f62b563a-774c-46ae-8efb-82df3aa0fdcb" />
 <img width="1366" height="768" alt="Screenshot 2026-12-02 013616" src="https://github.com/user-attachments/assets/ac10c5bb-8dfb-4b95-8466-86b4c75c8b2c" />
-In this Repository we have The Economist Magazine data set we have all region data set for yearly and monthy data
-so we have to analyse the output and insights for all the regions and have to provide output for sale improvisation in all the regions 
-so for analysis we utilised tableau .
+
